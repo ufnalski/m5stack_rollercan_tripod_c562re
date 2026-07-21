@@ -1,0 +1,21 @@
+# STM32CubeIDE for VS Code
+/m5stack_rollercan_tripod_c562re_cmake/.settings/
+/m5stack_rollercan_tripod_c562re_cmake/.vscode/
+/m5stack_rollercan_tripod_c562re_cmake/arch/
+/m5stack_rollercan_tripod_c562re_cmake/build/
+/m5stack_rollercan_tripod_c562re_cmake/cmake/
+/m5stack_rollercan_tripod_c562re_cmake/generated/
+/m5stack_rollercan_tripod_c562re_cmake/stm32c5xx_dfp/
+/m5stack_rollercan_tripod_c562re_cmake/stm32c5xx_drivers/
+/m5stack_rollercan_tripod_c562re_cmake/user_modifiable/
+/m5stack_rollercan_tripod_c562re_cmake/utilities/
+.clangd
+CMakePresets.JSON
+
+# User files
+/Assets/Tools/
+/Assets/Videos/
+/Assets/Docs/
+/Assets/Arduino/
+/Assets/Libs/
+/Assets/Images/HighRes/
